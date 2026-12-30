@@ -14,6 +14,7 @@ const PROJECTS = [
   { id: 6, title: 'Hedda', type: 'Short film', role: 'DP', thumbnail: 'https://img.youtube.com/vi/_aKbLq1zFek/maxresdefault.jpg', youtubeId: '_aKbLq1zFek' },
   { id: 7, title: 'TASHA TARUSØVA Many Ways to Kill', type: 'Music video', role: 'Assistant camera', thumbnail: 'https://img.youtube.com/vi/SkPoHk4TBME/maxresdefault.jpg', youtubeId: 'SkPoHk4TBME' },
   { id: 8, title: 'OLIVES, TEA & FAMILY TIES', type: 'Short film', role: 'Colorist', thumbnail: 'https://img.youtube.com/vi/narMe99tako/maxresdefault.jpg', youtubeId: 'narMe99tako' },
+  { id: 9, title: 'CAPITULO 1 - EL CASO DE NICOLAS MALPONE', type: 'Documentary', role: 'DOP', thumbnail: 'https://i.ytimg.com/vi/D3k2MTBaNPQ/hqdefault.jpg', youtubeId: 'D3k2MTBaNPQ' },
 ]
 
 // Kept as a permanent, user-facing layout switcher (not a throwaway dev

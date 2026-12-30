@@ -9,12 +9,12 @@ Portfolio site for Fernando Rivas Miranda, a cinematographer & colorist. Built w
 - **Home** — fullscreen looping video background (streamed from Mux), animated title/subtitle, and the main nav menu with hover-preview panels for each section.
 - **Information** — bio, specialties, social links, and a rotating photo.
 - **Photography** — a paginated "photos on a table" gallery with a click-to-expand rack-focus lightbox.
-- **Featured Work** — 5 real video projects, switchable between 4 layouts (grid/stacked/list/carousel), each opening a Mux-powered video player on click.
+- **Featured Work** — 9 video projects, switchable between 4 layouts (grid/stacked/list/carousel), each opening its Mux or YouTube video player on click.
 
 ## Tech stack
 
 - **React 19** + **Vite**
-- **Mux** (`@mux/mux-player-react`, `hls.js`) — all video (hero background + Featured Work) streams from Mux, not local files
+- **Mux** (`@mux/mux-player-react`, `hls.js`) and YouTube embeds — video is hosted remotely, not stored in this repo
 - Plain CSS per component (no CSS framework) — custom properties in `src/index.css` drive the 3-theme system (light/dark/color)
 - `oxlint` for linting
 
