@@ -6,12 +6,12 @@ import './FeaturedWork.css'
 // from YouTube via `youtubeId`. Real thumbnail frames live in public/img/,
 // while YouTube provides the new project's thumbnail.
 const PROJECTS = [
-  { id: 1, title: 'A Way of Being', type: 'Documentary', role: 'DP, Editor & Colorist', thumbnail: '/img/featured1.jpg', video: '/videos/featured1.mp4', muxPlaybackId: 'PjyVc2TvuwdwBGgqd3BLTUO7jEoGBe00BwKIAOF01ObtU' },
-  { id: 2, title: 'The Secret of Happiness', type: 'Short film', role: 'DP & Colorist', thumbnail: '/img/featured2.jpg', video: '/videos/featured2.mp4', muxPlaybackId: 'bm014XS5RgZJPuuIA00mDds4GjwUn00g6ySuvYzY16OYvc' },
-  { id: 3, title: 'The Big Task', type: 'Short film', role: 'DP & Colorist', thumbnail: '/img/featured3.jpg', video: '/videos/featured3.mov', muxPlaybackId: '2iQOs3GimNNRjih9rJ6kzB4401m1Y01IrjZ29LbGKfTEE' },
+  { id: 1, title: 'A Way of Being', type: 'Documentary', role: 'Director, DOP, Editor & Colorist', thumbnail: '/img/featured1.jpg', video: '/videos/featured1.mp4', muxPlaybackId: 'PjyVc2TvuwdwBGgqd3BLTUO7jEoGBe00BwKIAOF01ObtU' },
+  { id: 2, title: 'The Secret of Happiness', type: 'Short film', role: 'DOP & Colorist', thumbnail: '/img/featured2.jpg', video: '/videos/featured2.mp4', muxPlaybackId: 'bm014XS5RgZJPuuIA00mDds4GjwUn00g6ySuvYzY16OYvc' },
+  { id: 3, title: 'The Big Task', type: 'Short film', role: 'DOP & Colorist', thumbnail: '/img/featured3.jpg', video: '/videos/featured3.mov', muxPlaybackId: '2iQOs3GimNNRjih9rJ6kzB4401m1Y01IrjZ29LbGKfTEE' },
   { id: 4, title: 'Interviews Workshop', type: 'Interview', role: 'Colorist', thumbnail: '/img/featured4.jpg', video: '/videos/featured4.mov', muxPlaybackId: '5m7Mh3jH43ovbqX5vIuPAKgttQZ6CSvjfYJzhBuDCKM' },
-  { id: 5, title: 'Untitled Unmastered', type: 'Extreme Sports Video', role: 'DP, Editor & Colorist', thumbnail: '/img/featured5.png', video: '/videos/featured5.mp4', muxPlaybackId: 'yGLyxtLIsYac1j0002I010001gxW3loUYOq0100DOnL2bhNj00g' },
-  { id: 6, title: 'Hedda', type: 'Short film', role: 'DP', thumbnail: 'https://img.youtube.com/vi/_aKbLq1zFek/maxresdefault.jpg', youtubeId: '_aKbLq1zFek' },
+  { id: 5, title: 'Untitled Unmastered', type: 'Extreme Sports Video', role: 'DOP, Editor & Colorist', thumbnail: '/img/featured5.png', video: '/videos/featured5.mp4', muxPlaybackId: 'yGLyxtLIsYac1j0002I010001gxW3loUYOq0100DOnL2bhNj00g' },
+  { id: 6, title: 'Hedda', type: 'Short film', role: 'DOP', thumbnail: 'https://img.youtube.com/vi/_aKbLq1zFek/maxresdefault.jpg', youtubeId: '_aKbLq1zFek' },
   { id: 7, title: 'TASHA TARUSØVA Many Ways to Kill', type: 'Music video', role: 'Assistant camera', thumbnail: 'https://img.youtube.com/vi/SkPoHk4TBME/maxresdefault.jpg', youtubeId: 'SkPoHk4TBME' },
   { id: 8, title: 'OLIVES, TEA & FAMILY TIES', type: 'Short film', role: 'Colorist', thumbnail: 'https://img.youtube.com/vi/narMe99tako/maxresdefault.jpg', youtubeId: 'narMe99tako' },
   { id: 9, title: 'CAPITULO 1 - EL CASO DE NICOLAS MALPONE', type: 'Documentary', role: 'DOP', thumbnail: 'https://i.ytimg.com/vi/D3k2MTBaNPQ/hqdefault.jpg', youtubeId: 'D3k2MTBaNPQ' },
